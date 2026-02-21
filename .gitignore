@@ -1,0 +1,6 @@
+Plaintext
+node_modules/
+.clasp.json
+creds.json
+npm-debug.log*
+.DS_Store
